@@ -110,7 +110,7 @@ services:
   # Integration tests through Caddy against real Postgres and Redis (seeds first):
   # docker compose --profile tools run --rm api-test
   api-test:
-    image: node:26.13-bookworm-slim
+    image: node:26.14-bookworm-slim
     profiles: [tools]
     working_dir: /app
     volumes:
